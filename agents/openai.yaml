@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub New Project Toplist"
+  short_description: "Rank newly created open-source GitHub repositories by Stars"
+  default_prompt: "Use $github-new-repo-toplist to find and summarize the top 10 newly created open-source GitHub repositories by Stars."
